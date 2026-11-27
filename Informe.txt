@@ -1,0 +1,30 @@
+1 - Librerias utilizadas para Analisis Exploratorio.
+
+    - Pandas:       Utilizado para cargar los datos a un DataFrame y para modificar las filas y columnas tales como el formato de la fecha, 
+                    y tambien se utilizo para analizar los datos con sus funciones.
+
+    - Numpy:        Utilizada para calculos numericos dentro del DataFrame, tal como con las series para identificar los cambios de año.
+
+    - Matplotlib:   Creacion de graficos para la visualizacion de la informacion.
+
+    - Seaborn:      Creacion de graficos estadisticos para la visualizacion y analisis de la informacion.
+
+2 - Modificacion de la columna FECHA.
+    - Esta columna estaba como tipo de dato String, lo que dificultaba la manipulacion de estos datos a la hora de hacer calculos calculos.
+
+    - Se opto por modificarla al tipo de dato DateTime, para poder hacer uso de las funciones de este tipo de dato, 
+      y aparte poder llevar un correcto ordenamiento cronologico a la hora de sortear los datos en orden cronologico.
+
+    - Posteriormente procedimos a la eliminacion de filas con fechas invalidas, 
+      en este caso solo fue el pie del documento el cual estaba en un formato que no corresponde al de los datos del DataSet.
+    
+3 - Sumatoria de Nulos
+    - Procedimos a realizar un conteo de los nulos explicitamente establecidos en el DataSet.
+
+    - Posteriormente realizamos un conteo del rango de dias que existen entre la fecha del primer registro hasta el ultimo.
+      Con esa informacion se descubrio que existen una gran cantidad de fechas faltantes en el DataSet, y las cuales siguen un patron año tras año.
+    
+    - Las filas faltantes fueron catalogadas como Nulos Implicitos.
+
+4 - 
+
