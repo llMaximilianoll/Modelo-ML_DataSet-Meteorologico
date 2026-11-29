@@ -1,4 +1,4 @@
-,PRECIP_MM,EVAP_MM,TMAX_C,TMIN_C
+FECHA,PRECIP_MM,EVAP_MM,TMAX_C,TMIN_C
 2003-09-05,False,False,False,False
 1965-12-12,False,False,False,False
 2015-09-16,False,False,False,False
